@@ -26,14 +26,15 @@ const AppRoutes = () => {
              <Route  path="/sign-up" element={<SignUp />} />
 
              <Route  path="/Dashboard" element={ 
-                      <ProtectedRoute> 
+                     <ProtectedRoute> 
                          <DashboardLayout> 
                            <Dashboard /> 
                          </DashboardLayout> 
-                    </ProtectedRoute> } />
+                     </ProtectedRoute>
+                    } />
 
              <Route  path="*" element={<NotFound/>} />
-    </Routes>
+          </Routes>
      );
 }
  

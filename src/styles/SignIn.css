@@ -1,40 +1,86 @@
 form {
-  width: 100%;
-  max-width: 380px;
-  margin: 80px auto;
-  padding: 30px;
+  width: 90%;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 25px 20px;
   background: #fff;
   border-radius: 12px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.3s ease;
 }
 
 form div {
-  margin-bottom: 18px;
+  margin-bottom: 16px;
+  position: relative;
 }
 
 label {
   display: block;
   margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
 }
 
 input[type="email"],
-input[type="password"] {
+input[type="password"],
+input[type="number"],
+select {
   width: 100%;
-  padding: 10px;
+  padding: 10px 12px;
+  border: 1.8px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+select:focus {
+  border-color: #2240c5;
+  box-shadow: 0 0 6px rgba(34, 64, 197, 0.3);
+  outline: none;
+}
+
+input[type="tel"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.8px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  height: 40px;
+  line-height: 20px;
+  box-sizing: border-box;
+}
+
+input[type="tel"]:focus {
+  border-color: #2240c5;
+  box-shadow: 0 0 6px rgba(34, 64, 197, 0.3);
+  outline: none;
+}
+
+input[type="submit"],
+input[type="button"] {
+  display: inline-block;
+  width: 48%;
+  padding: 10px 0;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
 }
 
 input[type="submit"] {
-  display: block;        
-  margin: 20px auto 0;  
-  padding: 10px 22px;    
   background: linear-gradient(135deg, #2240c5, #163ca3);
-  color: white;
-  font-weight: 600;
-  font-size: 14px;
-  border: none;
-  border-radius: 5px; 
-  cursor: pointer;
-  transition: 0.3s ease;
+  color: #fff;
+  margin-right: 4%;
 }
 
 input[type="submit"]:hover {
@@ -46,15 +92,21 @@ input[type="submit"]:active {
   transform: scale(0.96);
 }
 
-small {
-  display: block;
-  margin-top: 6px;
-  color: #dc2626;          
-  font-size: 12px;
-  font-weight: 500;
+input[type="button"] {
+  background: #f3f3f3;
+  color: #333;
+}
+
+input[type="button"]:hover {
+  background: #e1e1e1;
 }
 
 small {
+  display: block;
+  margin-top: 6px;
+  color: #dc2626;
+  font-size: 12px;
+  font-weight: 500;
   animation: fadeIn 0.3s ease-in-out;
 }
 
@@ -66,5 +118,58 @@ small {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+.react-phone-number-input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.react-phone-number-input input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.8px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  height: 40px;
+  line-height: 20px;
+  box-sizing: border-box;
+}
+
+.react-phone-number-input input:focus {
+  border-color: #2240c5;
+  box-shadow: 0 0 6px rgba(34, 64, 197, 0.3);
+  outline: none;
+}
+
+
+.react-phone-number-input .PhoneInputCountryIcon {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.react-phone-number-input .PhoneInputCountrySelect {
+  height: 100%;
+}
+
+.react-phone-number-input .PhoneInputInput {
+  border: none;
+  width: calc(100% - 50px);
+  height: 100%;
+  padding-left: 8px;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  form {
+    padding: 20px 15px;
+  }
+
+  input[type="submit"],
+  input[type="button"] {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 10px;
   }
 }

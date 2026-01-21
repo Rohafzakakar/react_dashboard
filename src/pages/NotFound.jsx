@@ -8,7 +8,7 @@ const NotFound = () => {
     return (
         <>
         <h1>404 - Not found </h1>
-        <p>the pege you are lookingv for does noot exist</p>
+        <p>the pege you are looking for does noot exist</p>
         <button onClick={goBack}> GO BACK  </button>
         </> 
     
